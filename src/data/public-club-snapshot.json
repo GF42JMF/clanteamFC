@@ -1,0 +1,1696 @@
+{
+  "savedAt": "2026-12-04T02:35:58.031Z",
+  "players": [
+    {
+      "id": "1",
+      "name": "Matías De Gouveia",
+      "age": 37,
+      "phone": "",
+      "jerseyNumber": 1,
+      "position": "GK",
+      "positions": [
+        "GK"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-25-141.jpg",
+      "stats": {
+        "matches": 15,
+        "goals": 0,
+        "assists": 1,
+        "mvp": 2
+      }
+    },
+    {
+      "id": "2",
+      "name": "Guillermo Fontes",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 2,
+      "position": "DEF",
+      "positions": [
+        "DFC",
+        "DFD",
+        "DFI"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/8-24-5.jpg",
+      "stats": {
+        "matches": 18,
+        "goals": 0,
+        "assists": 3,
+        "mvp": 1
+      }
+    },
+    {
+      "id": "4",
+      "name": "Gastón Pirotto",
+      "age": 24,
+      "phone": "",
+      "jerseyNumber": 4,
+      "position": "MID",
+      "positions": [
+        "MD"
+      ],
+      "image": "https://ui-avatars.com/api/?background=C2185B&color=fff&size=512&font-size=0.4",
+      "stats": {
+        "matches": 10,
+        "goals": 0,
+        "assists": 2,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "a975d4b4-0e00-4b1e-bae6-02cb579436ec",
+      "name": "Leandro Bonjour",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 5,
+      "position": "DEF",
+      "positions": [
+        "DFC",
+        "MCD"
+      ],
+      "image": "",
+      "stats": {
+        "matches": 5,
+        "goals": 1,
+        "assists": 1,
+        "mvp": 2
+      }
+    },
+    {
+      "id": "5",
+      "name": "Leandro Passerini",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 6,
+      "position": "MID",
+      "positions": [
+        "MCO",
+        "MCD",
+        "MD"
+      ],
+      "image": "https://ui-avatars.com/api/?background=C2185B&color=fff&size=512&font-size=0.4",
+      "stats": {
+        "matches": 19,
+        "goals": 0,
+        "assists": 6,
+        "mvp": 3
+      }
+    },
+    {
+      "id": "6",
+      "name": "Guillermo Cengeri",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 7,
+      "position": "DEF",
+      "positions": [
+        "DFI",
+        "DFD"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-12-43.jpg",
+      "stats": {
+        "matches": 16,
+        "goals": 4,
+        "assists": 4,
+        "mvp": 1
+      }
+    },
+    {
+      "id": "7",
+      "name": "Gonzalo Ramos",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 8,
+      "position": "DEF",
+      "positions": [
+        "DFC",
+        "MCD",
+        "MI",
+        "MD"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-22-141.jpg",
+      "stats": {
+        "matches": 12,
+        "goals": 15,
+        "assists": 1,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "8",
+      "name": "Julián Rocha",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 9,
+      "position": "FWD",
+      "positions": [
+        "SP",
+        "DC"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/7-19-80.jpg",
+      "stats": {
+        "matches": 20,
+        "goals": 38,
+        "assists": 5,
+        "mvp": 8
+      }
+    },
+    {
+      "id": "9",
+      "name": "Nicolás López",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 10,
+      "position": "FWD",
+      "positions": [
+        "MCD",
+        "MI",
+        "MD",
+        "MCO",
+        "SP",
+        "DC"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-23-141.jpg",
+      "stats": {
+        "matches": 20,
+        "goals": 15,
+        "assists": 12,
+        "mvp": 6
+      }
+    },
+    {
+      "id": "10",
+      "name": "Guillermo Figueredo",
+      "age": 25,
+      "phone": "",
+      "jerseyNumber": 11,
+      "position": "FWD",
+      "positions": [
+        "SP",
+        "DC",
+        "MD"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-43-25.jpg",
+      "stats": {
+        "matches": 8,
+        "goals": 7,
+        "assists": 1,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "11",
+      "name": "Agustín Werosch",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 12,
+      "position": "DEF",
+      "positions": [
+        "DFC",
+        "DFD"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/8-10-5.jpg",
+      "stats": {
+        "matches": 5,
+        "goals": 3,
+        "assists": 0,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "12",
+      "name": "Agustín Rocha",
+      "age": 27,
+      "phone": "",
+      "jerseyNumber": 13,
+      "position": "MID",
+      "positions": [
+        "MCD",
+        "MD",
+        "MI"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/3-10-2-scaled.jpg",
+      "stats": {
+        "matches": 11,
+        "goals": 1,
+        "assists": 2,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "13",
+      "name": "Gastón Curbelo",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 16,
+      "position": "MID",
+      "positions": [
+        "MD"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-46-27.jpg",
+      "stats": {
+        "matches": 17,
+        "goals": 1,
+        "assists": 5,
+        "mvp": 1
+      }
+    },
+    {
+      "id": "14",
+      "name": "Santiago De Gouveia",
+      "age": 34,
+      "phone": "",
+      "jerseyNumber": 18,
+      "position": "MID",
+      "positions": [
+        "DFI",
+        "MI",
+        "EI"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-14-99.jpg",
+      "stats": {
+        "matches": 9,
+        "goals": 4,
+        "assists": 1,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "15",
+      "name": "Enzo Rubín",
+      "age": 26,
+      "phone": "",
+      "jerseyNumber": 19,
+      "position": "DEF",
+      "positions": [
+        "DFC",
+        "DFI"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/4-25-22.jpg",
+      "stats": {
+        "matches": 6,
+        "goals": 2,
+        "assists": 0,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "16",
+      "name": "Sebastián Sosa",
+      "age": 27,
+      "phone": "",
+      "jerseyNumber": 22,
+      "position": "DEF",
+      "positions": [
+        "DFC",
+        "DFD"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-17-140.jpg",
+      "stats": {
+        "matches": 13,
+        "goals": 0,
+        "assists": 1,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "17",
+      "name": "Gonzalo Jacques",
+      "age": 30,
+      "phone": "",
+      "jerseyNumber": 30,
+      "position": "MID",
+      "positions": [
+        "MD",
+        "MCO",
+        "SP"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/1-36-86.jpg",
+      "stats": {
+        "matches": 15,
+        "goals": 5,
+        "assists": 3,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "18",
+      "name": "Andrés Quintero",
+      "age": 26,
+      "phone": "",
+      "jerseyNumber": 44,
+      "position": "GK",
+      "positions": [
+        "GK"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/8-4-6.jpg",
+      "stats": {
+        "matches": 4,
+        "goals": 0,
+        "assists": 0,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "19",
+      "name": "Matias Perez",
+      "age": 25,
+      "phone": "",
+      "jerseyNumber": 80,
+      "position": "MID",
+      "positions": [
+        "MCO",
+        "MD",
+        "SP"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/8-28-5.jpg",
+      "stats": {
+        "matches": 7,
+        "goals": 5,
+        "assists": 0,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "20",
+      "name": "Nahuel Martínez",
+      "age": 29,
+      "phone": "",
+      "jerseyNumber": 99,
+      "position": "FWD",
+      "positions": [
+        "SP",
+        "DC"
+      ],
+      "image": "https://mundialitouy.com/wp-content/uploads/8-1-6.jpg",
+      "stats": {
+        "matches": 10,
+        "goals": 23,
+        "assists": 2,
+        "mvp": 1
+      }
+    },
+    {
+      "id": "ex-ignacio-ojeda",
+      "name": "Ignacio Ojeda",
+      "age": 27,
+      "phone": "",
+      "jerseyNumber": 901,
+      "position": "DEF",
+      "positions": [],
+      "image": "",
+      "stats": {
+        "matches": 0,
+        "goals": 1,
+        "assists": 0,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "ex-santiago-trapote",
+      "name": "Santiago Trapote",
+      "age": 27,
+      "phone": "",
+      "jerseyNumber": 902,
+      "position": "MID",
+      "positions": [],
+      "image": "",
+      "stats": {
+        "matches": 0,
+        "goals": 2,
+        "assists": 0,
+        "mvp": 0
+      }
+    },
+    {
+      "id": "ex-elian-hernandez",
+      "name": "Elian Hernandez",
+      "age": 27,
+      "phone": "",
+      "jerseyNumber": 903,
+      "position": "MID",
+      "positions": [],
+      "image": "",
+      "stats": {
+        "matches": 0,
+        "goals": 1,
+        "assists": 0,
+        "mvp": 0
+      }
+    }
+  ],
+  "matches": [
+    {
+      "id": "m-1772420877109",
+      "opponent": "BELGIAN ROYALE",
+      "date": "2026-02-28",
+      "result": "5-3",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [
+        "1",
+        "8",
+        "5",
+        "17",
+        "20",
+        "2",
+        "9",
+        "15",
+        "4",
+        "7",
+        "10",
+        "16",
+        "19"
+      ],
+      "voteCloseAt": "2026-03-03T03:07:57.109+00:00",
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-057",
+      "opponent": "REAL BAÑIL",
+      "date": "2025-12-06",
+      "result": "1 - 1",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-056",
+      "opponent": "NAPOLITANOS",
+      "date": "2025-11-22",
+      "result": "3 - 5",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 2
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-055",
+      "opponent": "INTER MONTEVIDEO",
+      "date": "2025-11-08",
+      "result": "2 - 2",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-054",
+      "opponent": "FICHAS JUEGAN",
+      "date": "2025-10-25",
+      "result": "1 - 2",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-053",
+      "opponent": "UNION VECINAL",
+      "date": "2025-10-18",
+      "result": "4 - 3",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Santiago De Gouveia",
+          "goals": 2
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-052",
+      "opponent": "SOL ORIENTAL",
+      "date": "2025-10-11",
+      "result": "2 - 0",
+      "win": true,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Santiago De Gouveia",
+          "goals": 2
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-051",
+      "opponent": "FICHAS JUEGAN",
+      "date": "2025-10-04",
+      "result": "4 - 4",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Matias Perez",
+          "goals": 1
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        },
+        {
+          "playerName": "Gaston Curbelo",
+          "goals": 1
+        },
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-050",
+      "opponent": "FUSION",
+      "date": "2025-09-13",
+      "result": "1 - 2",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-049",
+      "opponent": "NAPOLITANOS",
+      "date": "2025-08-30",
+      "result": "1 - 1",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Matias Perez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-048",
+      "opponent": "GH DONKEY",
+      "date": "2025-08-16",
+      "result": "1 - 4",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Agustin Werosch",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-047",
+      "opponent": "BELGIAN ROYALE",
+      "date": "2025-08-09",
+      "result": "2 - 3",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 2
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-046",
+      "opponent": "REAL EXCESO",
+      "date": "2025-07-26",
+      "result": "2 - 4",
+      "win": false,
+      "location": "POLIDEPORTIVO CARRASCO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        },
+        {
+          "playerName": "Enzo Rubin",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-045",
+      "opponent": "NAPOLITANOS",
+      "date": "2025-07-05",
+      "result": "2 - 3",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-044",
+      "opponent": "DELTA",
+      "date": "2025-06-28",
+      "result": "3 - 0",
+      "win": true,
+      "location": "SIN DESIGNAR",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-043",
+      "opponent": "UNION VECINAL",
+      "date": "2025-06-14",
+      "result": "0 - 4",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-042",
+      "opponent": "BELGIAN ROYALE",
+      "date": "2025-06-07",
+      "result": "2 - 1",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Enzo Rubin",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-041",
+      "opponent": "FICHAS JUEGAN",
+      "date": "2025-05-31",
+      "result": "3 - 2",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 3
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-040",
+      "opponent": "FUSION",
+      "date": "2025-05-24",
+      "result": "5 - 3",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 3
+        },
+        {
+          "playerName": "Guillermo Cengeri",
+          "goals": 1
+        },
+        {
+          "playerName": "Elian Hernandez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-039",
+      "opponent": "REAL EXCESO",
+      "date": "2025-05-17",
+      "result": "2 - 1",
+      "win": true,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 2
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-038",
+      "opponent": "GH DONKEY",
+      "date": "2025-05-03",
+      "result": "3 - 2",
+      "win": true,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 2
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-037",
+      "opponent": "FICHAS JUEGAN",
+      "date": "2024-12-07",
+      "result": "0 - 1",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-036",
+      "opponent": "FUSION",
+      "date": "2024-11-30",
+      "result": "4 - 2",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 3
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-035",
+      "opponent": "C.A. CICLON",
+      "date": "2024-11-16",
+      "result": "5 - 2",
+      "win": true,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 3
+        },
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-034",
+      "opponent": "SUPERCAMPEONES",
+      "date": "2024-11-09",
+      "result": "8 - 5",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 4
+        },
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        },
+        {
+          "playerName": "Gonzalo Jacques",
+          "goals": 1
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-033",
+      "opponent": "BANDIDOS",
+      "date": "2024-11-02",
+      "result": "3 - 0",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-032",
+      "opponent": "NAPOLITANOS",
+      "date": "2024-10-19",
+      "result": "1 - 1",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Agustin Werosch",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-031",
+      "opponent": "DELTA",
+      "date": "2024-10-05",
+      "result": "4 - 6",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        },
+        {
+          "playerName": "Guillermo Cengeri",
+          "goals": 1
+        },
+        {
+          "playerName": "Guillermo Figueredo",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-030",
+      "opponent": "FUSION",
+      "date": "2024-09-28",
+      "result": "1 - 4",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-029",
+      "opponent": "FICHAS JUEGAN",
+      "date": "2024-09-21",
+      "result": "4 - 7",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 3
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-028",
+      "opponent": "GH DONKEY",
+      "date": "2024-09-14",
+      "result": "4 - 2",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Julian Rocha",
+          "goals": 3
+        },
+        {
+          "playerName": "Agustin Rocha",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-027",
+      "opponent": "PINEROLO",
+      "date": "2024-09-07",
+      "result": "5 - 4",
+      "win": true,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 2
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Julian Rocha",
+          "goals": 2
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-026",
+      "opponent": "GH DONKEY",
+      "date": "2024-07-27",
+      "result": "2 - 2",
+      "win": false,
+      "location": "INGENIEROS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Matias Perez",
+          "goals": 1
+        },
+        {
+          "playerName": "Santiago Trapote",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-025",
+      "opponent": "FICHAS JUEGAN",
+      "date": "2024-07-20",
+      "result": "2 - 6",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        },
+        {
+          "playerName": "Agustin Werosch",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-024",
+      "opponent": "PIBES DEL CAP",
+      "date": "2024-07-13",
+      "result": "3 - 0",
+      "win": true,
+      "location": "SIN DESIGNAR",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-023",
+      "opponent": "PINEROLO",
+      "date": "2024-07-06",
+      "result": "1 - 8",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-022",
+      "opponent": "FUSION",
+      "date": "2024-06-29",
+      "result": "2 - 3",
+      "win": false,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Matias Perez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-021",
+      "opponent": "C.A. CICLON",
+      "date": "2024-06-15",
+      "result": "0 - 3",
+      "win": false,
+      "location": "POLIDEPORTIVO CARRASCO",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-020",
+      "opponent": "DELTA",
+      "date": "2024-06-08",
+      "result": "1 - 10",
+      "win": false,
+      "location": "CIUDAD FUTBOL",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-019",
+      "opponent": "BANDIDOS",
+      "date": "2024-06-01",
+      "result": "5 - 3",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 2
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 2
+        },
+        {
+          "playerName": "Gonzalo Jacques",
+          "goals": 1
+        },
+        {
+          "playerName": "Santiago Trapote",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-018",
+      "opponent": "NAPOLITANOS",
+      "date": "2024-05-18",
+      "result": "1 - 3",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-017",
+      "opponent": "WANDERFULL",
+      "date": "2023-11-18",
+      "result": "6 - 2",
+      "win": true,
+      "location": "EL ENCUENTRO",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 2
+        },
+        {
+          "playerName": "Gonzalo Jacques",
+          "goals": 2
+        },
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        },
+        {
+          "playerName": "Matias Perez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-016",
+      "opponent": "VALLE MIÑOR",
+      "date": "2023-10-28",
+      "result": "3 - 5",
+      "win": false,
+      "location": "LOS CEIBOS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 2
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-015",
+      "opponent": "DELTA",
+      "date": "2023-10-21",
+      "result": "1 - 7",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-014",
+      "opponent": "SAN DIEGO",
+      "date": "2023-09-30",
+      "result": "0 - 8",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-013",
+      "opponent": "LA BAJADA",
+      "date": "2023-09-23",
+      "result": "3 - 4",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 2
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-012",
+      "opponent": "CEBOLLATI",
+      "date": "2023-09-16",
+      "result": "2 - 4",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-011",
+      "opponent": "VALLE MIÑOR",
+      "date": "2023-08-12",
+      "result": "3 - 4",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 2
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-010",
+      "opponent": "WANDERFULL",
+      "date": "2023-08-05",
+      "result": "3 - 2",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 2
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-009",
+      "opponent": "INTERNADOS",
+      "date": "2023-07-29",
+      "result": "3 - 7",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 2
+        },
+        {
+          "playerName": "Guillermo Cengeri",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-008",
+      "opponent": "LA FALTA",
+      "date": "2023-07-22",
+      "result": "2 - 5",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-007",
+      "opponent": "C.A. CICLON",
+      "date": "2023-07-15",
+      "result": "1 - 9",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-006",
+      "opponent": "REAL BAÑIL",
+      "date": "2023-07-01",
+      "result": "0 - 5",
+      "win": false,
+      "location": "LOS CEIBOS",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-005",
+      "opponent": "DELTA",
+      "date": "2023-06-24",
+      "result": "2 - 1",
+      "win": true,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 2
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-004",
+      "opponent": "RESISTENCIA",
+      "date": "2023-06-10",
+      "result": "1 - 2",
+      "win": false,
+      "location": "LOS CEIBOS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-003",
+      "opponent": "MILAN",
+      "date": "2023-06-03",
+      "result": "0 - 8",
+      "win": false,
+      "location": "LA MASIA",
+      "mvp": "",
+      "scorers": [],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-002",
+      "opponent": "PAKEPIREN",
+      "date": "2023-05-27",
+      "result": "1 - 1",
+      "win": false,
+      "location": "EUROGRASS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Ignacio Ojeda",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    },
+    {
+      "id": "ctuy-001",
+      "opponent": "LA BAJADA",
+      "date": "2023-05-13",
+      "result": "5 - 4",
+      "win": true,
+      "location": "LOS CEIBOS",
+      "mvp": "",
+      "scorers": [
+        {
+          "playerName": "Nahuel Martinez",
+          "goals": 1
+        },
+        {
+          "playerName": "Gonzalo Jacques",
+          "goals": 1
+        },
+        {
+          "playerName": "Nicolas Lopez",
+          "goals": 1
+        },
+        {
+          "playerName": "Gonzalo Ramos",
+          "goals": 1
+        },
+        {
+          "playerName": "Guillermo Cengeri",
+          "goals": 1
+        }
+      ],
+      "images": [],
+      "eligiblePlayerIds": [],
+      "votes": {},
+      "votedBy": []
+    }
+  ],
+  "photos": []
+}

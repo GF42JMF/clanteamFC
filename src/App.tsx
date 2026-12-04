@@ -7,7 +7,7 @@ import DuesSection from './components/ClubDues';
 import MVPSection from './components/MVPSection';
 import AdminAccessPanel from './components/ClubAccess';
 import ClubSummary from './components/ClubSummary';
-import { api, auth, invalidateClub, upsertPlayer } from './services/api';
+import { api, auth, getInitialPlayers, getPublicSnapshot, invalidateClub, upsertPlayer } from './services/api';
 import { ASSETS } from './constants';
 import { Match, Player, UserAccount, UserRole } from './types';
 import { LayoutDashboard, Users, Trophy, Image as ImageIcon, Wallet, Menu, X, Instagram, Shield } from 'lucide-react';
@@ -48,26 +48,44 @@ const App: React.FC = () => {
   // Controls the Highlighted Pill in Nav
   const [activeNavId, setActiveNavId] = useState('home');
 
-  const [players, setPlayers] = useState<Player[]>([]);
+  const [players, setPlayers] = useState<Player[]>(getInitialPlayers);
   const [matches, setMatches] = useState<Match[]>(() => getLocalMatches());
+  const [dataStatus,setDataStatus]=useState<'checking'|'live'|'offline'>('checking');
+  const [snapshotAt,setSnapshotAt]=useState(()=>getPublicSnapshot().savedAt);
+  const refreshPending=useRef<Promise<void>|null>(null);
+  const liveRole:UserRole=dataStatus==='live'?role:'public';
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   // Lock to prevent spy update during click-scroll animation
   const isManualScrolling = useRef(false);
 
-  const refreshClub = useCallback(async () => {
-    invalidateClub();
-    const [nextPlayers, nextMatches] = await Promise.all([fetchPlayers(), fetchMatches()]);
-    setPlayers(nextPlayers); setMatches(nextMatches);
+  const refreshClub = useCallback(():Promise<void> => {
+    if(refreshPending.current)return refreshPending.current;
+    invalidateClub();setDataStatus('checking');
+    const request=(async()=>{
+      try{
+        const [nextPlayers,nextMatches]=await Promise.all([fetchPlayers(),fetchMatches()]);
+        setPlayers(nextPlayers);setMatches(nextMatches);setSnapshotAt(getPublicSnapshot().savedAt);setDataStatus('live');
+      }catch(e){setDataStatus('offline');throw e;}
+    })().finally(()=>{refreshPending.current=null;});
+    refreshPending.current=request;return request;
   }, []);
   useEffect(() => {
     let mounted=true;
-    Promise.all([auth.session(),fetchPlayers(),fetchMatches()]).then(([session,ps,ms])=>{
-      if(!mounted)return;setCurrentUser(session.user);setMode(session.mode);setPlayers(ps);setMatches(ms);
-    }).catch(e=>{if(mounted)setNotice(e.message||'No se pudo cargar el club.');});
+    auth.session().then(session=>{
+      if(!mounted)return;setCurrentUser(session.user);setMode(session.mode);
+    }).catch(()=>{if(mounted)setNotice('No se pudo comprobar la sesión. Podés seguir consultando el club.');});
+    void refreshClub().catch(()=>{});
     return()=>{mounted=false;};
-  }, []);
+  }, [refreshClub]);
+  useEffect(()=>{
+    if(dataStatus!=='offline')return;
+    const retry=()=>{void refreshClub().catch(()=>{});};
+    const timer=window.setInterval(retry,30000);
+    window.addEventListener('online',retry);window.addEventListener('focus',retry);
+    return()=>{window.clearInterval(timer);window.removeEventListener('online',retry);window.removeEventListener('focus',retry);};
+  },[dataStatus,refreshClub]);
   useEffect(()=>{if(role!=='admin'){setUsers([]);return;}auth.users().then(setUsers).catch(e=>setNotice(e.message));},[role]);
   useEffect(()=>{if(!notice)return;const id=setTimeout(()=>setNotice(''),7000);return()=>clearTimeout(id);},[notice]);
   const handleSaveMatch=useCallback(async(nextMatch:Match)=>{
@@ -355,6 +373,12 @@ const App: React.FC = () => {
 
       {mode==='preview'&&<div className="preview-ribbon">VISTA PREVIA LOCAL · Los cambios administrativos de prueba no se envían a Supabase.</div>}
       {notice&&<div role="status" className="club-notice" onClick={()=>setNotice('')}>{notice}</div>}
+      {dataStatus!=='live'&&<aside className="club-data-status" role="status" aria-live="polite">
+        <div><strong>{dataStatus==='checking'?'Comprobando información actualizada…':'Mostrando la última copia guardada'}</strong>
+        <p>Historial y plantilla verificados el {new Date(snapshotAt).toLocaleString('es-UY')}.
+        {dataStatus==='offline'&&' La conexión no está disponible. La administración requiere conexión.'}</p></div>
+        <button className="club-button secondary" disabled={dataStatus==='checking'} onClick={()=>{void refreshClub().catch(()=>{});}}>{dataStatus==='checking'?'Actualizando…':'Reintentar'}</button>
+      </aside>}
       {/* Main Content */}
       <main>
         {viewMode !== 'dues' || role !== 'admin' ? (
@@ -404,38 +428,38 @@ const App: React.FC = () => {
               <TeamManager
                 players={players}
                 setPlayers={setPlayers}
-                canViewTactics={role !== 'public'}
+                canViewTactics={liveRole !== 'public'}
                 onDeletePlayer={handleDeletePlayer}
-                canManage={role === 'admin'}
+                canManage={liveRole === 'admin'}
                 onSavePlayer={handleSavePlayer}
               />
             </div>
             <div id="matches-section">
               <MatchesSection
-                role={role}
+                role={liveRole}
                 players={players}
                 matches={matches}
                 onSaveMatch={handleSaveMatch}
                 onDeleteMatch={handleDeleteMatch}
               />
             </div>
-            {role !== 'public' && (
+            {liveRole !== 'public' && (
               <MVPSection
-                role={role}
+                role={liveRole}
                 currentUser={currentUser}
                 players={players}
                 matches={matches}
                 onVote={handleVote}
               />
             )}
-            <div id="gallery-section"><GallerySection role={role} /></div>
-            {role === 'admin' && (
+            <div id="gallery-section"><GallerySection role={liveRole} /></div>
+            {liveRole === 'admin' && (
               <AdminAccessPanel users={users} onSaveUser={handleSaveUser} players={players} />
             )}
           </>
         ) : (
           <div className="pt-24 animate-fade-in">
-             <DuesSection players={players} />
+             {dataStatus==='live'?<DuesSection players={players} />:<div className="club-panel max-w-4xl mx-auto my-12"><h2 className="font-display text-4xl">Cuotas del club</h2><p className="text-gray-400 mt-4">Para consultar o registrar cuotas se necesita una conexión actualizada. La copia pública solo conserva el historial deportivo y las fotos.</p></div>}
           </div>
         )}
       </main>

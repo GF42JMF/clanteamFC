@@ -19,6 +19,14 @@ El servidor lee los jugadores, partidos, goleadores y fotos del proyecto Supabas
 
 Las imágenes nuevas se guardan en el bucket público clan-media para mostrarlas en la galería. Solo el servidor puede escribir en ese bucket. Los datos de cuotas, usuarios y sesiones tienen acceso exclusivo desde las rutas administrativas autenticadas.
 
+## Disponibilidad e historial público
+
+El 3 de diciembre de 2026 se reactivó el proyecto Supabase que estaba pausado. El plan gratuito puede pausar proyectos con poca actividad. La web conserva ahora una copia pública verificada de jugadores, estadísticas, partidos y fotos en `src/data/public-club-snapshot.json`, además de la última consulta correcta en el navegador. Las fotos de los jugadores se sirven desde `public/images/players`.
+
+La copia se muestra desde el primer render mientras se consulta la fuente actual. Si no hay conexión se mantiene visible, con su fecha y un aviso permanente, y se permite reintentar. La página vuelve a consultar al recuperar la conexión o el foco, y cada 30 segundos mientras sigue abierta y sin conexión. La carga del historial funciona independientemente de la comprobación de sesión.
+
+La copia pública excluye contactos, identidades de votantes, cuentas, sesiones, contraseñas y movimientos de cuotas. Las funciones administrativas siguen requiriendo conexión y autorización reales; no guardan movimientos en una copia local. Supabase continúa siendo la fuente de verdad. Para renovar la copia incluida con una versión, capturar exclusivamente las respuestas públicas correctas de `/api/club` y `/api/gallery` y sanitizarlas con `publicSnapshot`.
+
 ## Configurar Supabase
 
 1. En el SQL Editor del proyecto ejecutar supabase/club-admin.sql. Crea la tabla privada y el bucket; no modifica partidos ni jugadores existentes.
@@ -29,7 +37,7 @@ La clave pública compartida anteriormente permite leer el historial. No reempla
 
 ## Publicar un NUEVO servicio en Render
 
-El archivo render.yaml configura un Web Service de Node en el plan Free, separado del servicio anterior. Debe publicar la rama codex/club-original-2027 del repositorio del usuario. La rama está preparada localmente; para subirla hace falta acceso de escritura a GitHub.
+El archivo render.yaml documenta el Web Service de Node en el plan Free, separado del servicio anterior. El servicio `clanteamfc-club` publica automáticamente la rama `codex/club-original-2027` en https://clanteamfc-club.onrender.com/. Las variables de producción se administran en Render.
 
 - Node: 24.22.1, dentro de la rama 24.
 - Build: corepack pnpm install --frozen-lockfile && corepack pnpm run build
@@ -52,8 +60,6 @@ Requisitos: Node 24 y pnpm 11.25.0. Ejecutar pnpm install --frozen-lockfile, pnp
 
 Las diez pruebas usan una base de memoria aislada: permisos, sesión HttpOnly, cuotas entre sesiones, conflictos de edición, validación de origen, usuarios y contraseñas, MVP sin suplantación ni voto duplicado, archivo no destructivo, tácticas F7, galería y cierre de sesión. El modo de memoria se rechaza en producción. Las pruebas no escriben sobre Supabase.
 
-Comprobado en la vista previa: portada HTTP 200 y lectura de 58 partidos y 22 jugadores del proyecto existente. El modo local está identificado con una franja y sus cambios de prueba son temporales. El guardado en producción requiere aplicar la migración y configurar las variables privadas. La publicación en Render está pendiente de acceso a Render/GitHub y de esa configuración.
-
-No se pudo realizar una nueva revisión visual automatizada en este turno porque la herramienta de navegador no estaba disponible. La interfaz parte de los mismos componentes y estilos de la web original; se verificaron TypeScript y la compilación de producción.
+La copia verificada del 3 de diciembre contiene 58 partidos y 23 jugadores leídos del servicio real. Las pruebas de caché comprueban arranque sin almacenamiento del navegador, recuperación ante datos corruptos, conservación de cambios públicos verificados y exclusión de datos privados.
 
 Referencias de despliegue: https://render.com/docs/web-services · https://render.com/docs/blueprint-spec · https://render.com/docs/node-version · https://supabase.com/docs/guides/getting-started/api-keys
